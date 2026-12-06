@@ -4,9 +4,9 @@
     "name": "PBKDF2",
     "hash": "SHA-256",
     "iter": 310000,
-    "salt": "3NoJiU7RHJMOJXcpkK6STg=="
+    "salt": "dQEtkKVx5PwT+Wzcx+nDRA=="
   },
-  "verifier": "7pEN23iegqu8LtiyoNuQ5ifhjHhRqMyKTZ4+BVRCi1YSjyHWusc=",
+  "verifier": "snnfPT03tfKYpjARty7KH0YmINtcfPwzYjzyOUX6IHSNe9Jkalk=",
   "docs": [
     {
       "id": "dashboard",
